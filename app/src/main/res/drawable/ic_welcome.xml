@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="220dp"
+    android:height="220dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- simple runner-ish shape as placeholder -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M6,21c0-4 4-9 6-11s6-4 9-4v2c-3,0-6,1-8,3s-5,7-7,10z" />
+</vector>

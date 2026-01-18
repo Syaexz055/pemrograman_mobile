@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="btn_radius">12dp</dimen>
+    <dimen name="btn_height">52dp</dimen>
+    <dimen name="padding_page">24dp</dimen>
+    <dimen name="splash_image_size">160dp</dimen>
+    <dimen name="title_size">26sp</dimen>
+    <dimen name="subtitle_size">14sp</dimen>
+</resources>

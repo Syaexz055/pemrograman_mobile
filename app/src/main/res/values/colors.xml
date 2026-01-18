@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green_500">#04C204</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="white">#FFFFFF</color>
+    <color name="teal_700">#018786</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_500">#2196F3</color>
+    <color name="bg">#F5F5F5</color>
+    <color name="primary">#16A34A</color>         <!-- hijau CalTrack -->
+    <color name="primary_dark">#0F8A3B</color>
+    <color name="muted">#8E8E93</color>
+    <color name="btn_shadow">#22000000</color>
+</resources>

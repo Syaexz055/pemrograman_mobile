@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">CallTrackApps</string>
+    <string-array name="activity_labels">
+        <item>Sangat ringan (1.2)
+            "Sangat jarang olahaga"</item>
+
+        <item>Ringan (1.375)
+            "Berolahraga 1-3 kali dalam seminggu"</item>
+
+        <item>Sedang (1.55)
+            "Berolahraga 3-5 kali dalam seminggu"</item>
+
+        <item>Aktif (1.725)
+            "Berolahraga 6-7 kali dalam seminggu"</item>
+
+        <item>Sangat aktif (1.9)
+            "Sehari hari bekerja fisik / Atlet"</item>
+    </string-array>
+
+    <string-array name="activity_values">
+        <item>1.2</item>
+        <item>1.375</item>
+        <item>1.55</item>
+        <item>1.725</item>
+        <item>1.9</item>
+    </string-array>
+
+    <string-array name="goal_labels">
+        <item>Menjaga berat badan</item>
+        <item>Diet (defisit)</item>
+        <item>Bulk (surplus)</item>
+    </string-array>
+
+    <string-array name="goal_values">
+        <item>maintain</item>
+        <item>diet</item>
+        <item>bulk</item>
+    </string-array>
+</resources>
